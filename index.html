@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Funmilayo Oshebeyo</title>
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="icon" href="favicon.ico?v=2" type="image/x-icon">
+        <link rel="shortcut icon" href="favicon.ico?v=2" type="image/x-icon">
+        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2">
+        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <!-- Move these colours to style.css during the responsive styling pass. -->
+        <style>
+            #projects { background-color: #FFFFFF; }
+                #experience { background-color: #F8F3FF; }
+                #leadership { background-color: #FFFCF5; }
+                #skills { background-color: #FFFFFF; }
+                #contact { background-color: #EDE2FF; }
+            </style>
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container-fluid">
+
+                <a class="navbar-brand" href="#home">Funmilayo O.</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Funmilayo</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                            <li class="nav-item"><a class="nav-link mx-lg-2" href="#home">Home</a></li>
+                            <li class="nav-item"><a class="nav-link mx-lg-2" href="#projects">Projects</a></li>
+                            <li class="nav-item"><a class="nav-link mx-lg-2" href="#experience">Experience</a></li>
+                            <li class="nav-item"><a class="nav-link mx-lg-2" href="#leadership">Leadership</a></li>
+                            <li class="nav-item"><a class="nav-link mx-lg-2" href="#skills">Skills</a></li>
+                            <li class="nav-item"><a class="nav-link mx-lg-2" href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <section id="home" class="hero-section">
+                <h1 class="myName">Oluwafunmilayo Oshebeyo</h1>
+                <p id="portfText" class="typewriterText"></p>
+
+                <div class="notepad container">
+                    <h2 class="bigNoteText">Hi, I'm Funmilayo</h2>
+                    <p class="noteText">I'm a Sophomore at CUNY - CSI, a CS Major, and a Break Through Tech AI/ML fellow.</p>
+                    <p class="noteText">My journey, both educational and personal, is one filled with leadership and excellence.
+                        I was the <span class="makeBold">Head Girl</span> in secondary school, the <span class="makeBold">Secretary General of the Student Council</span> in my A-levels program, and currently the <span class="makeBold">President</span> of the Computer Science Club at my university.
+                        I've been <span class="makeBold">Valedictorian twice and counting</span>, and I am grateful for every opportunity and experience I have had.</p>
+                    <p class="noteText">I enjoy trying out new things, hacking, and making cool stuff. I build both hardware and software projects, and I have major interests in Artificial Intelligence, its applications, and Robotic systems.</p>
+                </div>
+            </section>
+
+            <section id="projects" class="projects-section">
+                <h2 class="section-title someText">Here are some of my projects</h2>
+
+                <section id="projectsCarousel" class="projects-carousel" aria-label="Project carousel">
+                    <button id="projectsPrev" class="leftandrightbuttons" type="button" aria-label="Previous project">&#10094;</button>
+
+                    <div class="projects-viewport">
+                        <div class="projects-track">
+
+                            <div class="card project-card">
+                                <img src="images/projects/stratosphere.png" class="card-img-top" alt="Stratosphere">
+                                <div class="card-body">
+                                    <h3 class="card-title">Stratosphere</h3>
+                                    <p class="card-text">An RC ESP32-powered drone.</p>
+                                    <a href="https://github.com/Dee-24r/stratosphere" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repo!</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/BTT-swytch-predicting-job-satisfaction.png" class="card-img-top" alt="Job satisfaction">
+                                <div class="card-body">
+                                    <h3 class="card-title">Predicting Job Satisfaction</h3>
+                                    <p class="card-text"> <a href="https://www.breakthroughtech.org/">Break Through Tech</a> x <a href="https://swytch.careers/">Swytch</a> </p>
+                                    <a href="https://github.com/Break-Through-Tech/Swytch-2C-predicting-job-satisfaction-from-person-job-fit" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repo!</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/QuizMe.png" class="card-img-top" alt="QuizMe">
+                                <div class="card-body">
+                                    <h3 class="card-title">QuizMe</h3>
+                                    <p class="card-text">Test your knowledge with my quiz app!</p>
+                                    <a href="https://quizme-f98r.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Try it out!</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/8-bit-sar-adc-gds-render.png" class="card-img-top" alt="SAR ADC GDS render">
+                                <div class="card-body">
+                                    <h3 class="card-title">8 bit SAR ADC ASIC Chip</h3>
+                                    <p class="card-text">Analog-to-Digital Converter</p>
+                                    <a href="https://github.com/Dee-24r/8-bit-sar-adc-controller" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repo!</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/sprint.png" class="card-img-top" alt="Sprint pic">
+                                <div class="card-body">
+                                    <h3 class="card-title">Sprint</h3>
+                                    <p class="card-text">An RC ESP32-powered car.</p>
+                                    <a href="https://github.com/Dee-24r/sprint" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repository</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/AuraLamp.jpeg" class="card-img-top" alt="Aura Lamp">
+                                <div class="card-body">
+                                    <h3 class="card-title">Aura Lamp</h3>
+                                    <p class="card-text">Not your ordinary lamp :) </p>
+                                    <a href="https://github.com/parya7254/Aura" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repo!</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/Rocky.jpg" class="card-img-top" alt="Can Clean">
+                                <div class="card-body">
+                                    <h3 class="card-title">Rocky/Can Clean</h3>
+                                    <p class="card-text">Hackathon Group project - Identifies and disposes empty cans</p>
+                                    <a href="https://user-cdn.hackclub-assets.com/019e3a01-506f-7c05-a176-3d5db50b231a/output.mp4" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See it in action</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/clarify.png" class="card-img-top" alt="Clarify">
+                                <div class="card-body">
+                                    <h3 class="card-title">Clarify</h3>
+                                    <p class="card-text">Team project- AI study assistant, generates flashcards and summaries.</p>
+                                    <a href="https://clarify-study.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Try it out</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/creepAndCollect.png" class="card-img-top" alt="Creep and Collect">
+                                <div class="card-body">
+                                    <h3 class="card-title">Creep and Collect</h3>
+                                    <p class="card-text">A cool game built with Godot.</p>
+                                    <a href="https://hack-girl.itch.io/creep-and-collect" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Play Game</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/atmoscore.png" class="card-img-top" alt="AtmosCore">
+                                <div class="card-body">
+                                    <h3 class="card-title">AtmosCore</h3>
+                                    <p class="card-text">A weather station with two modules!</p>
+                                    <a href="https://github.com/parya7254/AtmosCore" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repo!</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/GoBlinky.png" class="card-img-top" alt="GoBlinky">
+                                <div class="card-body">
+                                    <h3 class="card-title">GoBlinky</h3>
+                                    <p class="card-text">My chaser board - STOP sign but it says Go</p>
+                                    <a href="https://github.com/Dee-24r/GoBlinky" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See repository</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/sleepySleepover.png" class="card-img-top" alt="sleepy screenshot">
+                                <div class="card-body">
+                                    <h3 class="card-title">Sleepy</h3>
+                                    <p class="card-text">Team build for a hackathon.</p>
+                                    <a href="https://jadyn-h.github.io/Sleepy_sleepover/main.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Try it out</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/day-2-day.png" class="card-img-top" alt="Day-2-Day">
+                                <div class="card-body">
+                                    <h3 class="card-title">Day-2-Day</h3>
+                                    <p class="card-text">A vibe-coded web app for organising daily activities.</p>
+                                    <a href="https://day-2-day.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Try it out</a>
+                                </div>
+                            </div>
+
+                            <div class="card project-card">
+                                <img src="images/projects/ai-surveillance-threat-detection.png" class="card-img-top" alt="Surveillance">
+                                <div class="card-body">
+                                    <h3 class="card-title">AI Surveillance Threat Detection</h3>
+                                    <p class="card-text">Simulated a threat detection system in Kaggle notebooks.</p>
+                                    <a href="https://www.kaggle.com/code/danielleoshebeyo/surveillance-threat-detection" target="_blank" rel="noopener noreferrer" class="btn btn-primary">See Notebook</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="projectsNext" class="leftandrightbuttons" type="button" aria-label="Next project">&#10095;</button>
+                </section>
+            </section>
+            <!-- EXPERIENCE SECTION BEGINS -->
+
+            <section id="experience" class="experience-section">
+
+                <div class="section-wrapper">
+
+                    <h2 class="section-title">Experience</h2>
+
+                    <div class="experience-timeline">
+
+                        <!-- Break Through Tech -->
+
+                        <article class="experience-item">
+
+                            <div class="experience-date">
+                                <p>2026 – 2027</p>
+                            </div>
+
+                            <div class="timeline-marker" aria-hidden="true"></div>
+
+                            <div class="experience-content">
+
+                                <h3>AI/ML Fellow</h3>
+
+                                <a href="https://www.breakthroughtech.org/"
+                                    class="organisation"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    Break Through Tech
+                                </a>
+
+                                <p class="experience-location">
+                                    Cornell Tech, New York
+                                </p>
+
+                                <p class="experience-description">
+                                    Through the Break Through Tech AI program, I've
+                                    been exploring machine learning, from preparing
+                                    datasets to training and evaluating models.
+                                </p>
+
+                                <p class="experience-description">
+                                    I worked with a team of fellows and our industry
+                                    partner, Swytch, to explore how the relationship
+                                    between people and their jobs can help predict
+                                    job satisfaction.
+                                </p>
+
+                                <a href="https://github.com/Break-Through-Tech/Swytch-2C-predicting-job-satisfaction-from-person-job-fit"
+                                    class="experience-link"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    See our project &nearr;
+                                </a>
+
+                                </div>
+
+                                </article>
+
+                        <!-- College Assistant -->
+
+                        <article class="experience-item">
+
+                            <div class="experience-date">
+                                <p>Aug 2026 – Present</p>
+                            </div>
+
+                            <div class="timeline-marker" aria-hidden="true"></div>
+
+                            <div class="experience-content">
+
+                                <h3>College Assistant</h3>
+
+                                <a href="https://www.csi.cuny.edu/"
+                                    class="organisation"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+                                    College of Staten Island, CUNY
+                                </a>
+
+                                    <p class="experience-location">
+                                    Office of Technology Training
+                                </p>
+
+                                <p class="experience-description">
+                                    I help incoming students learn to use CSI’s technology platforms
+                                    and provide technical support to students and staff.
+                                </p>
+                            </div>
+
+                        </article>
+
+                        <article class="experience-item">
+                            <div class="experience-date">
+                                <p>April 2025</p>
+                            </div>
+
+                            <div class="timeline-marker" aria-hidden="true"></div>
+
+                            <div class="experience-content">
+                                <h3>Medical Claims Billing Assistant</h3>
+                                <p class="organisation">WellaHealth Technologies</p>
+                                <p class="experience-description">
+                                    I reviewed medical claims for accuracy and resolved discrepancies in site information before filing.
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="experience-item">
+                            <div class="experience-date">
+                                <p>June 2024</p>
+                            </div>
+
+                            <div class="timeline-marker" aria-hidden="true"></div>
+
+                            <div class="experience-content">
+                                <h3>Student Intern</h3>
+                                <p class="organisation">National Social Investment Program Agency (NSIPA)</p>
+                                <p class="experience-description">
+                                    I wrote test scripts for a new client application and helped get the office ready for each workday.
+                                </p>
+                            </div>
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- EXPERIENCE SECTION ENDS -->
+
+            <!-- LEADERSHIP AND INVOLVEMENT SECTION BEGINS -->
+
+            <section id="leadership" class="leadership-section">
+
+                <div class="section-wrapper">
+
+                    <h2 class="section-title">Leadership &amp; Involvement</h2>
+
+                    <div class="leadership-list">
+
+                        <!-- Computer Science Club -->
+
+                        <article class="leadership-item">
+
+                            <figure class="leadership-photo">
+
+                                <img
+                                    src="images/leadership/cs-club.jpg"
+                                    alt="Computer Science Club at the College of Staten Island"
+                                    loading="lazy"
+                                    >
+
+                                    <figcaption>
+                                    CSI Computer Science Club
+                                </figcaption>
+
+                                </figure>
+
+                                    <div class="leadership-content">
+
+                                <p class="leadership-role">
+                                    President &middot; Former Treasurer
+                                </p>
+
+                                <h3>Computer Science Club</h3>
+
+                                <p class="leadership-organisation">
+                                    College of Staten Island, CUNY
+                                </p>
+
+                                <p>
+                                    I joined the leadership team of my university's
+                                    Computer Science Club as Treasurer and was later
+                                    elected President, becoming the club's first
+                                    female and youngest president!
+                                </p>
+
+                                <p>
+                                    From coding competitions and technical workshops
+                                    to game jams, I want to create a space where
+                                    students can explore computer science, build
+                                    things together and have fun doing it.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                        <!-- Sunbeam NYC -->
+
+                        <article class="leadership-item">
+
+                            <figure class="leadership-photo">
+
+                                <img
+                                    src="images/leadership/haven.jpg"
+                                    alt="Participants at Sunbeam NYC"
+                                    loading="lazy"
+                                    >
+
+                                    <figcaption>
+                                    Sunbeam NYC
+                                </figcaption>
+
+                                </figure>
+
+                                    <div class="leadership-content">
+
+                                <p class="leadership-role">
+                                    Event Organiser
+                                </p>
+
+                                <h3>Hack Club</h3>
+
+                                <p class="leadership-organisation">
+                                    New York City
+                                </p>
+
+                                <p>
+                                    What happens when you bring high school
+                                    students together for a full day of coding,
+                                    building and making new friends?
+                                </p>
+
+                                <p>
+                                    I've been organising coding events for teens
+                                    in NYC, working on everything from finding
+                                    sponsors and coordinating logistics to
+                                    creating a welcoming environment for
+                                    first-time hackers.
+                                </p>
+
+                                <p>
+                                    I'm currently organising my third one!
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                        <!-- Hackathons -->
+
+                        <article class="leadership-item">
+
+                            <figure class="leadership-photo">
+
+                                <img
+                                    src="images/leadership/hackathon.jpg"
+                                    alt="Working with teammates at a hackathon"
+                                    loading="lazy"
+                                    >
+
+                                    <figcaption>
+                                    Building things with cool people :)
+                                </figcaption>
+
+                                </figure>
+
+                            <div class="leadership-content">
+
+                                <p class="leadership-role">
+                                    Participant &amp; Builder
+                                </p>
+
+                                <h3>Hackathons</h3>
+
+                                <p>
+                                    Some of my favourite projects have started
+                                    with a team of people, an idea and a very
+                                    questionable amount of time to build it.
+                                </p>
+
+                                <p>
+                                    I've worked on everything from an AI-powered
+                                    study assistant to a project that identifies
+                                    and disposes of empty cans.
+                                </p>
+
+                                <p>
+                                    One of the projects I worked on, Clarify,
+                                    won both the Beginner and Education tracks!
+                                </p>
+
+                                <a href="#projects" class="experience-link">
+                                    Explore my projects &nearr;
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- LEADERSHIP AND INVOLVEMENT SECTION ENDS -->
+            <section id="skills" class="skillsDiv skills-section">
+                <div class="section-wrapper">
+                    <h2 class="section-title">Skills</h2>
+                    <div class="skillSections">
+                        <h3>Technologies</h3>
+                        <div class="skillListing">
+                            <span class="skill">KiCad</span>
+                            <span class="skill">C++</span>
+                            <span class="skill">Python</span>
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">HTML/CSS</span>
+                            <span class="skill">Git/GitHub</span>
+                            <span class="skill">Bootstrap</span>
+                            <span class="skill">Godot</span>
+                        </div>
+                    </div>
+
+                    <div class="skillSections">
+                        <h3>Soft Skills</h3>
+                        <div class="skillListing">
+                            <span class="skill">Leadership</span>
+                            <span class="skill">Communication</span>
+                            <span class="skill">Teamwork</span>
+                            <span class="skill">Problem-Solving</span>
+                        </div>
+
+                    </div>
+
+                    <div class="skillSections">
+                        <h3>Languages Spoken</h3>
+                        <div class="skillListing">
+                            <span class="skill">English</span>
+                            <span class="skill">Yoruba</span>
+                            <span class="skill">Spanish</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact-section">
+                <h2 class="section-title text-center">Let's connect!</h2>
+                <div class="abtDiv">
+
+                    <div class="littleDivs">
+                        <p class="titlee">Location</p>
+                        <p class="ans">New York, NY</p>
+                    </div>
+
+                    <div class="littleDivs">
+                        <p class="titlee">Email</p>
+                        <a class="ans" href="mailto:fummyoshe@gmail.com">fummyoshe@gmail.com</a>
+                    </div>
+
+                    <div class="littleDivs">
+                        <p class="titlee">LinkedIn</p>
+                        <a class="ans" href="https://linkedin.com/in/funmilayo-oshebeyo" target="_blank" rel="noopener noreferrer">funmilayo-oshebeyo</a>
+                    </div>
+
+                    <div class="littleDivs">
+                        <p class="titlee">GitHub</p>
+                        <a class="ans" href="https://github.com/Dee-24r" target="_blank" rel="noopener noreferrer">github.com/Dee-24r</a>
+                    </div>
+
+                </div>
+
+            </section>
+        </main>
+
+        <footer class="footer">
+            <a href="#home">Back to top &uarr;</a>
+            <p>&copy; 2026 Funmilayo Oshebeyo</p>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="app.js"></script>
+    </body>
+</html>
