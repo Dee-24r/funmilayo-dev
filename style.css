@@ -465,6 +465,47 @@ section[id] {
     }
 }
 
+@media (max-width: 768px) {
+
+    .leadership-collage {
+        width: 100%;
+        max-width: 400px;
+        padding: 6px;
+        gap: 14px;
+        margin: 0 auto;
+    }
+
+    .leadership-collage figure {
+        gap: 12px;
+    }
+
+    .leadership-collage img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        padding: 5px;
+        padding-bottom: 12px;
+        box-shadow: 0 3px 8px rgba(60, 35, 82, 0.13);
+        transform: rotate(-2deg);
+    }
+
+    .leadership-collage img + img {
+        transform: rotate(2deg);
+    }
+
+    .leadership-collage figure + figure img:first-child {
+        transform: rotate(1.5deg);
+    }
+
+    .leadership-collage figure + figure img + img {
+        transform: rotate(-2deg);
+    }
+
+    .leadership-collage figcaption {
+        font-size: 15px;
+        margin-top: 5px;
+    }
+}
 /* ===== Projects and carousel ===== */
 .projects-section {
     background: white;
